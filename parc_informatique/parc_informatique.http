@@ -1,0 +1,6 @@
+@parc_informatique_HostAddress = http://localhost:5063
+
+GET {{parc_informatique_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
